@@ -1,0 +1,104 @@
+.breadcrumb {
+  position: relative;
+  background-image: url(https://set-coffee.com/wp-content/uploads/2022/06/back1.jpg);
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 36px;
+  padding: 132px 24px 28px;
+  color: #fff8f0;
+  text-align: center;
+  direction: rtl;
+}
+
+.breadcrumb::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(26, 14, 9, 0.28) 0%,
+    rgba(26, 14, 9, 0.55) 100%
+  );
+}
+
+.inner {
+  position: relative;
+  z-index: 1;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.title {
+  margin: 0 0 8px;
+  font-size: clamp(1.35rem, 2.4vw, 1.85rem);
+  line-height: 1.45;
+  font-family: shabnam-Bold, shabnam, sans-serif;
+  color: #fff8f0;
+}
+
+.trail {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  font-size: 13px;
+  color: rgba(255, 248, 240, 0.72);
+}
+
+.crumb {
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.sep {
+  margin: 0 8px;
+  opacity: 0.5;
+}
+
+.trail a {
+  color: rgba(255, 248, 240, 0.78);
+}
+
+.trail a:hover {
+  color: #fff;
+}
+
+.current {
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #fff8f0;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .breadcrumb {
+    padding: 118px 16px 22px;
+    margin-bottom: 28px;
+  }
+
+  .title {
+    font-size: 1.3rem;
+  }
+
+  .current {
+    max-width: 160px;
+  }
+}
+
+@media (max-width: 576px) {
+  .breadcrumb {
+    padding: 108px 14px 18px;
+  }
+
+  .title {
+    font-size: 1.18rem;
+  }
+
+  .trail {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,64 @@
+.layout {
+  background: white;
+  width: 100%;
+  direction: rtl;
+  height: 100vh;
+  color: black;
+  overflow: hidden;
+}
+
+.section {
+  display: flex;
+  height: 100%;
+}
+
+.contents {
+  width: 100%;
+  min-width: 0;
+  height: 100vh;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-gutter: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #711d1c #fff3ea;
+}
+
+.contents::-webkit-scrollbar {
+  width: 10px;
+}
+
+.contents::-webkit-scrollbar-track {
+  background: #fff3ea;
+  border-radius: 10px;
+}
+
+.contents::-webkit-scrollbar-thumb {
+  background: #711d1c;
+  border-radius: 10px;
+  border: 2px solid #fff3ea;
+}
+
+.contents::-webkit-scrollbar-thumb:hover {
+  background: #5c1615;
+}
+
+@media (max-width: 992px) {
+  .layout {
+    height: auto;
+    min-height: 100vh;
+    overflow-x: hidden;
+    overflow-y: visible;
+  }
+
+  .section {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .contents {
+    height: auto;
+    overflow: visible;
+    overflow-x: hidden;
+    padding-bottom: 24px;
+  }
+}

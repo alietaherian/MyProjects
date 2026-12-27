@@ -1,0 +1,119 @@
+.wrap {
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.tone_forest {
+  background: #114639;
+}
+
+.tone_wine {
+  background: #711d1c;
+}
+
+.link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.bar {
+  max-width: 1192px;
+  width: 100%;
+  margin: 0 auto;
+  min-height: 46px;
+  padding: 8px 30px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  color: #fff;
+  direction: rtl;
+  font-family: shabnam, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.icon {
+  flex-shrink: 0;
+  font-size: 1.2rem;
+  color: #d6e86a;
+}
+
+.text {
+  text-align: center;
+}
+
+.highlight {
+  color: #d6e86a;
+  font-weight: 700;
+  font-family: shabnam-Bold, shabnam, sans-serif;
+  white-space: nowrap;
+}
+
+.timer {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-right: 4px;
+}
+
+.timer span {
+  min-width: 28px;
+  height: 26px;
+  padding: 0 5px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #1a0e09;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 800;
+  font-family: shabnam-Bold, shabnam, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.timer em {
+  color: #d6e86a;
+  font-style: normal;
+  font-weight: 800;
+}
+
+@media (max-width: 1200px) {
+  .bar {
+    max-width: 100%;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+@media (max-width: 992px) {
+  .bar {
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 768px) {
+  .bar {
+    min-height: 42px;
+    padding: 8px 16px;
+    gap: 8px;
+    font-size: 12px;
+  }
+
+  .highlight {
+    white-space: normal;
+  }
+
+  .timer span {
+    min-width: 24px;
+    height: 22px;
+    font-size: 11px;
+  }
+}

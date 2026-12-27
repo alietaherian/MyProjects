@@ -1,0 +1,383 @@
+
+.tabel_container {
+  width: 100%;
+}
+
+.table_wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table_head {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  margin-bottom: 10px;
+  direction: ltr;
+}
+
+.table_head h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #1a0e09;
+  direction: rtl;
+}
+
+.table {
+  border-spacing: 0;
+  color: black;
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+}
+
+.table th {
+  border: none;
+  color: #000000;
+  text-align: center;
+}
+
+.table tr {
+  vertical-align: middle;
+}
+
+.table td {
+  direction: rtl;
+}
+
+.table thead th {
+  padding-bottom: 1rem;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+}
+
+.table td,
+.table th {
+  padding: 8px 10px;
+  text-align: center;
+}
+
+.table tbody tr td:last-child {
+  padding: 8px 5px !important;
+}
+
+.product {
+  display: flex;
+  align-items: center;
+  width: 365px;
+}
+
+.product img {
+  width: 80px;
+}
+
+.product a {
+  word-wrap: break-word;
+  line-height: 1.4;
+  display: inline-block;
+  font-size: 14px;
+  text-align: right;
+}
+
+.price {
+  color: #777 !important;
+  font-size: 14px;
+}
+
+/* ========== کانتر جدید ========== */
+.counter {
+  display: flex;
+  align-items: center;
+  border: 1.5px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 46px;
+}
+
+.counter_btn {
+  width: 38px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.2rem;
+  background: #f5f5f5;
+  transition: background 0.15s;
+  user-select: none;
+}
+
+.counter_btn:hover {
+  background: #e0e0e0;
+}
+
+.counter_value {
+  width: 40px;
+  text-align: center;
+  font-family: shabnam;
+  font-size: 1rem;
+  border-right: 1.5px solid #ddd;
+  border-left: 1.5px solid #ddd;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ========== دکمه‌ها و ورودی‌ها ========== */
+.delete_icon {
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+.cart_actions {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 20px;
+  direction: rtl;
+}
+
+.coupon_box {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-width: 0;
+}
+
+.coupon_row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.coupon_row input {
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  background-color: white;
+  color: black;
+  width: 230px;
+  max-width: 100%;
+  height: 46px;
+  box-sizing: border-box;
+  direction: rtl;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.action_btns {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.update_btn,
+.set_off_btn {
+  height: 46px;
+  padding: 0 20px;
+  font-size: 13px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.update_btn {
+  color: #333;
+  background-color: #f3f3f3;
+}
+
+.update_btn:hover {
+  background: #e8e8e8;
+}
+
+.clear_btn {
+  height: 32px;
+  padding: 0 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 0;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+  color: #333;
+  background-color: #f3f3f3;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+
+.clear_btn:hover:not(:disabled) {
+  background: #e8e8e8;
+}
+
+.clear_btn svg {
+  font-size: 0.95rem;
+}
+
+.set_off_btn {
+  padding: 0 22px;
+  color: white;
+  box-shadow: inset 0 -2px 0 rgba(0, 0, 0, 0.15);
+  background-color: rgb(0, 137, 121);
+}
+
+.set_off_btn:hover {
+  background: #711d1c;
+}
+
+/* ========== استایل‌های حالت خالی (در table.module.css) ========== */
+.emptyRow {
+  text-align: center;
+}
+
+.emptyContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 3rem 1rem;
+  color: rgb(52, 24, 14);
+  direction: rtl;
+}
+
+.emptyIcon {
+  font-size: 4rem;
+  color: rgba(52, 24, 14, 0.15);
+}
+
+.emptyContent p {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.emptyContent span {
+  color: #777;
+  margin-bottom: 1rem;
+}
+
+.emptyLink {
+  padding: 0.7rem 1.5rem;
+  background: rgb(52, 24, 14);
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.emptyLink:hover {
+  background: rgb(75, 35, 20);
+}
+
+/* ========== ریسپانسیو ========== */
+@media (max-width: 992px) {
+  .product {
+    width: auto;
+    max-width: 280px;
+  }
+}
+
+@media (max-width: 768px) {
+  .table_wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .cart_actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .coupon_row {
+    flex-wrap: wrap;
+  }
+
+  .coupon_row input,
+  .set_off_btn,
+  .update_btn {
+    width: 100%;
+  }
+
+  .action_btns {
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .table_head {
+    gap: 8px;
+  }
+
+  .table_head h2 {
+    font-size: 1.05rem;
+  }
+
+  .clear_btn {
+    height: 28px;
+    padding: 0 8px;
+    font-size: 11px;
+  }
+
+  .table thead {
+    display: none;
+  }
+
+  .table tbody tr {
+    display: block;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 8px;
+    margin-bottom: 16px;
+    padding: 12px;
+    text-align: right;
+  }
+
+  .table tbody tr td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 4px !important;
+    text-align: right;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  }
+
+  .table tbody tr td:last-child {
+    border-bottom: none;
+    justify-content: center;
+    padding-top: 12px !important;
+  }
+
+  .table tbody tr td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #333;
+    flex-shrink: 0;
+  }
+
+  .table tbody tr td:last-child::before {
+    display: none;
+  }
+
+  .product {
+    width: 100%;
+    max-width: none;
+    flex-direction: row-reverse;
+    justify-content: flex-start;
+  }
+
+  .product img {
+    width: 64px;
+    flex-shrink: 0;
+  }
+}

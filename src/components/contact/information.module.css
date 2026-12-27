@@ -1,0 +1,51 @@
+.Information {
+  direction: rtl;
+}
+
+.Information p {
+  font-size: 22px;
+  margin-bottom: 1.6rem;
+  margin-top: 0.6rem;
+  color: #1a0e09;
+  font-family: shabnam-Bold, shabnam, sans-serif;
+}
+
+.Information span {
+  color: #711d1c;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.Information div {
+  display: flex;
+  justify-content: flex-start;
+  gap: 14px;
+  flex-direction: row;
+  align-items: flex-start;
+  color: rgba(26, 14, 9, 0.62);
+  margin-bottom: 14px;
+}
+
+.Information div p {
+  font-size: 15px !important;
+  margin: 0 !important;
+  font-family: shabnam, sans-serif !important;
+  line-height: 1.8;
+}
+
+.Information div svg {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+  color: #114639;
+  margin-top: 2px;
+}
+
+@media (max-width: 768px) {
+  .Information p {
+    font-size: 18px;
+  }
+
+  .Information div p {
+    font-size: 14px !important;
+  }
+}

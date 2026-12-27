@@ -1,0 +1,310 @@
+.logo {
+  display: block;
+  width: 180px;
+  height: auto;
+  margin: 0 auto 2.75rem;
+  object-fit: contain;
+}
+
+.auth_stack {
+  width: 100%;
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.form {
+  display: grid;
+  padding: 10px 25px;
+  background-color: white;
+  width: 100%;
+  max-width: 380px;
+  font-family: shabnam;
+  margin: 0 auto 0.5rem;
+  border-radius: 10px;
+  box-shadow: 0px 3px 6px 0px rgba(0, 0, 0, 0.16);
+  text-align: center;
+  color: black;
+  box-sizing: border-box;
+}
+
+@media (min-width: 769px) {
+  .form {
+    background: rgba(255, 252, 247, 0.42);
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    box-shadow:
+      0 18px 48px rgba(61, 33, 23, 0.14),
+      inset 0 1px 0 rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(22px) saturate(170%);
+    -webkit-backdrop-filter: blur(22px) saturate(170%);
+  }
+
+  .redirect_to_home {
+    background: rgba(255, 252, 247, 0.5);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+}
+
+.input {
+  font-family: shabnam;
+  background-color: white;
+  padding: 13px;
+  color: black;
+  border: 1px solid black;
+  direction: rtl;
+  margin-top: 20px;
+  border-radius: 10px;
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+.checkbox p {
+  font-size: 14px;
+  font-family: shabnam;
+}
+
+.checkbox {
+  display: flex;
+  margin: 20px 0 10px;
+  justify-content: right;
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 6px;
+}
+
+.checkbox input {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 1rem;
+  height: 1rem;
+  border: 1px solid #d9d9d9;
+  border-radius: 1px;
+  vertical-align: sub;
+  transform: translateY(-10%);
+  outline: none;
+  flex-shrink: 0;
+}
+
+.checkbox input:checked {
+  background-color: rgb(52, 24, 14);
+  border-color: rgb(52, 24, 14);
+}
+
+.checkbox input:checked+label {
+  text-decoration: line-through;
+  color: #b3b3b3;
+  font-weight: 600;
+  background-color: #f7f7f7;
+}
+
+.checkbox input:checked:focus,
+.checkbox input:checked:hover {
+  box-shadow: 0 0 0 3px #d9d9d9;
+  border-color: rgb(52, 24, 14);
+}
+
+.checkbox input:after {
+  content: "";
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  top: 0;
+  background-image: url("data:image/svg+xml;base64,PHN2ZyBoZWlnaHQ9JzMwMHB4JyB3aWR0aD0nMzAwcHgnICBmaWxsPSIjZmZmZmZmIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCIgdmVyc2lvbj0iMS4xIiB4PSIwcHgiIHk9IjBweCI+PHRpdGxlPmljb25fYnlfUG9zaGx5YWtvdjEwPC90aXRsZT48ZGVzYz5DcmVhdGVkIHdpdGggU2tldGNoLjwvZGVzYz48ZyBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgZmlsbD0ibm9uZSIgZmlsbC1ydWxlPSJldmVub2RkIj48ZyBmaWxsPSIjZmZmZmZmIj48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNi4wMDAwMDAsIDI2LjAwMDAwMCkiPjxwYXRoIGQ9Ik0xNy45OTk5ODc4LDMyLjQgTDEwLjk5OTk4NzgsMjUuNCBDMTAuMjI2Nzg5MSwyNC42MjY4MDE0IDguOTczMTg2NDQsMjQuNjI2ODAxNCA4LjE5OTk4Nzc5LDI1LjQgTDguMTk5OTg3NzksMjUuNCBDNy40MjY3ODkxNCwyNi4xNzMxOTg2IDcuNDI2Nzg5MTQsMjcuNDI2ODAxNCA4LjE5OTk4Nzc5LDI4LjIgTDE2LjU4NTc3NDIsMzYuNTg1Nzg2NCBDMTcuMzY2ODIyOCwzNy4zNjY4MzUgMTguNjMzMTUyOCwzNy4zNjY4MzUgMTkuNDE0MjAxNCwzNi41ODU3ODY0IEw0MC41OTk5ODc4LDE1LjQgQzQxLjM3MzE4NjQsMTQuNjI2ODAxNCA0MS4zNzMxODY0LDEzLjM3MzE5ODYgNDAuNTk5OTg3OCwxMi42IEw0MC41OTk5ODc4LDEyLjYgQzM5LjgyNjc4OTEsMTEuODI2ODAxNCAzOC41NzMxODY0LDExLjgyNjgwMTQgMzcuNzk5OTg3OCwxMi42IEwxNy45OTk5ODc4LDMyLjQgWiI+PC9wYXRoPjwvZz48L2c+PC9nPjwvc3ZnPg==");
+  background-size: 40px;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.checkbox input:focus,
+.checkbox input:hover {
+  box-shadow: 0 0 0 3px #ebebeb;
+  border-color: #8c8c8c;
+}
+
+.btn_light {
+  color: rgb(109, 109, 109);
+  border: 1px solid rgb(214, 214, 214);
+  margin-bottom: 3rem;
+  cursor: pointer;
+  padding: 1rem;
+  font-family: shabnam;
+  background: rgb(242, 242, 242);
+  border-radius: 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.btn {
+  padding: 0.8rem;
+  cursor: pointer;
+  color: white !important;
+  font-family: shabnam;
+  background-color: rgb(52, 24, 14);
+  border-radius: 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.forgot_pass {
+  font-size: 13px;
+  margin: 15px 0;
+  cursor: pointer;
+}
+
+.form span {
+  text-align: right;
+  margin-top: 30px;
+  margin-bottom: 20px;
+  font-size: 13px;
+}
+
+.redirect_to_home {
+  display: block;
+  width: max-content;
+  max-width: calc(100% - 1rem);
+  margin: 12px auto 0;
+  padding: 0.75rem 1.4rem;
+  font-family: shabnam;
+  cursor: pointer;
+  font-size: 13px;
+  color: rgb(52, 24, 14);
+  background: #fff;
+  border: 1px solid rgba(52, 24, 14, 0.18);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.password_wrapper {
+  position: relative;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.password_wrapper .input {
+  margin-top: 0;
+  padding-left: 42px;
+}
+
+.eye_icon {
+  position: absolute;
+  left: 13px;
+  top: 50%;
+  transform: translateY(-200%);
+  cursor: pointer;
+  color: #888;
+  display: flex;
+  align-items: center;
+  line-height: 1;
+}
+
+.eye_icon:hover {
+  color: rgb(52, 24, 14);
+}
+
+
+@media (max-width: 992px) {
+  .auth_stack {
+    max-width: 420px;
+  }
+
+  .form {
+    max-width: 420px;
+  }
+
+  .logo {
+    width: 160px;
+    margin-bottom: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .logo {
+    width: 145px;
+    margin-bottom: 1.75rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .auth_stack {
+    max-width: min(380px, calc(100vw - 1.5rem));
+  }
+
+  .form {
+    margin: 0 auto;
+    padding: 16px 18px;
+    max-width: 100%;
+  }
+
+  .logo {
+    width: min(148px, 44vw);
+    margin-bottom: 1.75rem;
+  }
+
+  .input {
+    padding: 11px 12px;
+    margin-top: 14px;
+  }
+
+  .checkbox {
+    margin: 16px 0 8px;
+  }
+
+  .checkbox p {
+    font-size: 13px;
+  }
+
+  .btn,
+  .btn_light {
+    padding: 0.75rem;
+    font-size: 14px;
+  }
+
+  .btn_light {
+    margin-bottom: 2rem;
+  }
+
+  .forgot_pass {
+    font-size: 12px;
+    margin: 12px 0;
+  }
+
+  .form span {
+    font-size: 12px;
+    margin-top: 20px;
+    margin-bottom: 14px;
+  }
+
+  .redirect_to_home {
+    font-size: 12px;
+    padding: 0.65rem 1.2rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .eye_icon {
+    position: absolute;
+    transform: translateY(-150%);
+  }
+}
+
+@media (max-width: 380px) {
+  .form {
+    padding: 14px;
+  }
+
+  .logo {
+    width: min(140px, 42vw);
+    margin-bottom: 1.6rem;
+  }
+
+  .eye_icon {
+    position: absolute;
+    transform: translateY(-150%);
+  }
+}

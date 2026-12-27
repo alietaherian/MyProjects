@@ -1,0 +1,250 @@
+.title {
+    margin-top: 30px;
+    text-align: right;
+    position: relative;
+    font-size: 30px;
+    z-index: 1;
+    font-weight: 500;
+}
+
+.title:after {
+    border-bottom: 1px solid #711d1c;
+    box-shadow: 0 1px 0 0 #711d1c;
+    content: "";
+    margin: 0 auto;
+    position: absolute;
+    top: 51%;
+    left: 0;
+    right: 0;
+    width: 95%;
+    z-index: -1;
+}
+
+.title span {
+    background: #fff;
+    padding: 0 15px;
+    margin-right: 4rem;
+}
+
+.table_container {
+    padding: 24px 25px 40px;
+}
+
+.table {
+    width: 100%;
+    background-color: #f2f7fd;
+}
+
+.table tbody tr {
+    background-color: #fff;
+}
+
+.table th {
+    border: none;
+    color: #000;
+    text-align: center;
+}
+
+.table tr {
+    vertical-align: middle;
+}
+
+.table td,
+.table th {
+    padding: 8px 16px;
+    text-align: center;
+}
+
+.delete_btn {
+    font-size: 13px;
+    background: #711d1c;
+    padding: 0.4rem 0.7rem;
+    border: 0;
+    border-radius: 3px;
+    color: white;
+    cursor: pointer;
+    width: -webkit-fill-available;
+}
+
+.edit_btn,
+.btn {
+    font-size: 13px;
+    background: #000;
+    padding: 0.4rem 0.7rem;
+    cursor: pointer;
+    border: 0;
+    border-radius: 3px;
+    color: white;
+    width: -webkit-fill-available;
+    display: block;
+    text-align: center;
+}
+
+.check {
+    font-size: 13px;
+    background: #000;
+    padding: 0.4rem 0.7rem;
+    width: -webkit-fill-available;
+    cursor: pointer;
+    border: 0;
+    border-radius: 3px;
+    color: white;
+}
+
+.no_check {
+    font-size: 13px;
+    background: #711d1c;
+    padding: 0.4rem 0.7rem;
+    width: -webkit-fill-available;
+    cursor: pointer;
+    border: 0;
+    border-radius: 3px;
+    color: white;
+}
+
+.empty {
+    color: white;
+    background-color: #711d1c;
+    padding: 0.7rem 2rem;
+    width: max-content;
+    margin: 4rem auto;
+    font-size: 1.4rem;
+    border-radius: 5px;
+}
+
+/* ── فرم افزودن دسته‌بندی ── */
+.add_form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin-bottom: 8px;
+}
+
+.form_row {
+    display: flex;
+    gap: 16px;
+    align-items: flex-end;
+    flex-wrap: wrap;
+}
+
+.form_group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    flex: 1;
+    min-width: 140px;
+}
+
+.form_group label {
+    font-size: 20px;
+    font-weight: normal;
+    color: black;
+}
+
+/* ورودی‌های فرم – دقیقاً مانند ورودی‌های محصول */
+.form_input {
+    border: 3px solid #711d1c;
+    border-radius: 5px;
+    padding: 10px;
+    font-family: shabnam, Arial, sans-serif;
+    font-size: 14px;
+    background: #fff;
+    color: black;
+    width: 100%;
+    outline: none;
+    transition: border-color 0.15s;
+    box-sizing: border-box;
+    height: auto;
+    margin-top: 4px;
+}
+
+.form_input:focus {
+    border-color: #711d1c;
+    box-shadow: 0 0 0 2px rgba(113, 29, 28, 0.1);
+}
+
+/* استایل اختصاصی برای سلکت‌ها – فلش فاصله دار و زیبا */
+select.form_input {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23711d1c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: left 12px center;
+    background-size: 16px;
+    padding-left: 40px;
+    cursor: pointer;
+    direction: rtl;
+}
+
+select.form_input:focus {
+    box-shadow: 0 0 0 2px rgba(113, 29, 28, 0.1);
+}
+
+/* ورودی‌های ویرایش inline – هماهنگ با محصول */
+.edit_input {
+    border: 3px solid #711d1c;
+    border-radius: 5px;
+    padding: 8px;
+    font-family: shabnam, Arial, sans-serif;
+    font-size: 13px;
+    background: #fff;
+    color: black;
+    width: 100%;
+    outline: none;
+    transition: border-color 0.15s;
+    box-sizing: border-box;
+}
+
+.edit_input:focus {
+    border-color: #711d1c;
+    box-shadow: 0 0 0 2px rgba(113, 29, 28, 0.1);
+}
+
+/* سلول نام – فاصله از راست */
+.table td:nth-child(3) {
+    padding-right: 12px;
+}
+
+/* دکمه‌های سوییچ */
+.toggle_on,
+.toggle_off {
+    width: 48px;
+    height: 26px;
+    border-radius: 26px;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    transition: background 0.3s;
+    outline: none;
+}
+
+.toggle_on {
+    background: #34c759;
+    /* سبز iOS */
+}
+
+.toggle_off {
+    background: #e5e5ea;
+    /* خاکستری روشن */
+}
+
+.toggle_circle {
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: white;
+    transition: transform 0.3s;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.toggle_on .toggle_circle {
+    transform: translateX(22px);
+    /* حرکت به راست در حالت فعال */
+}

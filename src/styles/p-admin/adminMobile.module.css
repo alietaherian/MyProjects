@@ -1,0 +1,279 @@
+.page {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.heading {
+  min-width: 0;
+}
+
+.stack {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.flush {
+  min-width: 0;
+}
+
+.toneChip {
+  display: none;
+}
+
+.toneValue {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.form,
+.formGrid,
+.formRow {
+  min-width: 0;
+}
+
+@media (max-width: 992px) {
+  .heading {
+    font-size: 20px !important;
+    margin: 16px 16px 8px !important;
+  }
+
+  .heading span {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+  }
+
+  .heading:after,
+  .heading:before {
+    display: none !important;
+  }
+
+  .stack {
+    padding: 8px 16px 28px !important;
+    overflow: visible !important;
+  }
+
+  .flush {
+    padding: 0 !important;
+  }
+
+  .stack table,
+  .stack thead,
+  .stack tbody,
+  .stack tr,
+  .stack th,
+  .stack td {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .stack thead {
+    display: none;
+  }
+
+  .stack table {
+    background: transparent !important;
+    border-collapse: separate;
+    border-spacing: 0;
+  }
+
+  .stack tbody tr,
+  .stack tr {
+    background: #fff !important;
+    border: 1px solid rgba(113, 29, 28, 0.12);
+    border-radius: 14px;
+    padding: 12px 14px;
+    margin: 0 0 10px;
+    box-sizing: border-box;
+    overflow: visible;
+  }
+
+  .stack tr[data-tone="ok"] {
+    border-right: 4px solid #114639;
+  }
+
+  .stack tr[data-tone="bad"] {
+    border-right: 4px solid #711d1c;
+  }
+
+  .stack tr[data-answer]:not([data-open]) {
+    display: none !important;
+  }
+
+  .stack td,
+  .stack th {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 0 !important;
+    text-align: left !important;
+    border: 0 !important;
+    border-bottom: 1px solid rgba(26, 14, 9, 0.06) !important;
+    min-width: 0;
+    white-space: normal;
+    word-break: break-word;
+  }
+
+  .stack td:last-child {
+    border-bottom: 0 !important;
+  }
+
+  .stack td::before {
+    content: attr(data-label);
+    flex-shrink: 0;
+    max-width: 42%;
+    font-size: 12.5px;
+    color: #711d1c;
+    font-family: shabnam-Bold, shabnam, sans-serif;
+    text-align: right;
+  }
+
+  .stack td[data-label="شناسه"],
+  .toneId {
+    background: transparent !important;
+    color: inherit !important;
+  }
+
+  .toneValue {
+    width: 100%;
+    justify-content: flex-end;
+    gap: 8px;
+  }
+
+  .toneIndex {
+    display: inline-block;
+    color: #1a0e09;
+    font-family: shabnam-Bold, shabnam, sans-serif;
+  }
+
+  .toneChip {
+    display: inline-flex;
+    align-items: center;
+    min-height: 28px;
+    padding: 0 12px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-family: shabnam-Bold, shabnam, sans-serif;
+  }
+
+  .toneChip::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    margin-left: 6px;
+    border-radius: 50%;
+    background: currentColor;
+  }
+
+  .toneOk {
+    background: rgba(17, 70, 57, 0.12);
+    color: #114639;
+  }
+
+  .toneBad {
+    background: rgba(113, 29, 28, 0.12);
+    color: #711d1c;
+  }
+
+  .stack td:empty,
+  .stack td:not([data-label]) {
+    display: none;
+  }
+
+  .stack td button,
+  .stack td a {
+    width: auto !important;
+    min-width: 88px;
+    min-height: 36px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+
+  .stack td button[aria-haspopup="listbox"] {
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 44px;
+    height: auto;
+    padding: 8px 12px 8px 40px;
+    border: 1.5px solid #711d1c !important;
+    border-radius: 10px;
+    background: #fff !important;
+    color: #1a0e09 !important;
+    justify-content: flex-start;
+  }
+
+  .stack td button[class*="toggle"] {
+    min-width: 0;
+    width: 48px !important;
+    min-height: 26px;
+    height: 26px;
+    padding: 0;
+    border-radius: 26px;
+  }
+
+  .stack td img {
+    margin: 0;
+    max-width: 72px;
+    height: auto;
+  }
+
+  .form {
+    padding: 16px !important;
+  }
+
+  .form > p {
+    font-size: 20px !important;
+    margin-bottom: 12px !important;
+  }
+
+  .form label,
+  .formGrid label {
+    font-size: 14px !important;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr !important;
+    gap: 14px !important;
+  }
+
+  .form input,
+  .form select,
+  .form textarea,
+  .formGrid input,
+  .formGrid select,
+  .formGrid textarea,
+  .stack select {
+    font-size: 16px !important;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .formRow {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .formRow > div {
+    max-width: none !important;
+    min-width: 0 !important;
+    flex: none !important;
+  }
+
+  .form button,
+  .fullBtn {
+    width: 100%;
+  }
+
+  .empty {
+    margin: 2rem 16px !important;
+    font-size: 14px !important;
+    width: auto !important;
+    max-width: calc(100% - 32px);
+  }
+}

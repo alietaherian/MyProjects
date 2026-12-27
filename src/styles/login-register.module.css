@@ -1,0 +1,135 @@
+.login_register {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow-x: hidden;
+  overflow-y: auto;
+  width: 100%;
+  display: flex;
+  direction: ltr;
+  background: #fff8f1;
+}
+
+.form_bg,
+.image_wrap {
+  position: relative;
+  z-index: 1;
+}
+
+.image_wrap {
+  width: 50%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #1c1310;
+}
+
+.image_wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.form_bg {
+  width: 50%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem 1rem;
+  box-sizing: border-box;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 95% 70% at 4% 6%, rgba(113, 29, 28, 0.55) 0%, transparent 58%),
+    radial-gradient(ellipse 80% 62% at 100% 0%, rgba(17, 70, 57, 0.46) 0%, transparent 54%),
+    radial-gradient(ellipse 85% 58% at 96% 100%, rgba(113, 29, 28, 0.44) 0%, transparent 56%),
+    radial-gradient(ellipse 65% 50% at 8% 96%, rgba(201, 161, 90, 0.48) 0%, transparent 58%),
+    radial-gradient(ellipse 50% 38% at 50% 50%, rgba(255, 255, 255, 0.4) 0%, transparent 72%),
+    linear-gradient(165deg, #fff8f1 0%, #f4e6d4 38%, #ead6c0 72%, #f7eee4 100%);
+  box-shadow: inset 0 0 120px rgba(113, 29, 28, 0.16);
+}
+
+.form_bg::before {
+  content: "";
+  position: absolute;
+  inset: -42%;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 16% 14%, rgba(255, 255, 255, 0.82) 0%, transparent 24%),
+    radial-gradient(circle at 84% 18%, rgba(113, 29, 28, 0.52) 0%, transparent 30%),
+    radial-gradient(circle at 80% 82%, rgba(17, 70, 57, 0.46) 0%, transparent 32%),
+    radial-gradient(circle at 18% 84%, rgba(201, 161, 90, 0.5) 0%, transparent 28%),
+    radial-gradient(circle at 48% 46%, rgba(255, 248, 241, 0.55) 0%, transparent 26%);
+  filter: blur(64px) saturate(160%);
+}
+
+.form_bg > * {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 992px) {
+  .form_bg,
+  .image_wrap {
+    width: 50%;
+  }
+
+  .form_bg {
+    padding: 1.5rem 1rem 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .login_register {
+    flex-direction: column;
+    background:
+      radial-gradient(ellipse 70% 55% at 8% 12%, rgba(113, 29, 28, 0.28) 0%, transparent 58%),
+      radial-gradient(ellipse 55% 50% at 96% 8%, rgba(17, 70, 57, 0.2) 0%, transparent 52%),
+      radial-gradient(ellipse 60% 45% at 88% 92%, rgba(113, 29, 28, 0.18) 0%, transparent 55%),
+      radial-gradient(ellipse 40% 35% at 18% 88%, rgba(201, 161, 90, 0.22) 0%, transparent 60%),
+      linear-gradient(165deg, #fff8f1 0%, #f4e6d4 38%, #ead6c0 72%, #f7eee4 100%);
+  }
+
+  .login_register::before {
+    content: "";
+    position: absolute;
+    inset: -20%;
+    z-index: 0;
+    pointer-events: none;
+    background:
+      radial-gradient(circle at 30% 20%, rgba(255, 255, 255, 0.45) 0%, transparent 28%),
+      radial-gradient(circle at 72% 68%, rgba(17, 70, 57, 0.12) 0%, transparent 32%);
+    filter: blur(28px);
+  }
+
+  .image_wrap {
+    display: none;
+  }
+
+  .form_bg {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: 1.25rem 0.75rem 2rem;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .form_bg::before {
+    display: none;
+  }
+}
+
+@media (max-width: 576px) {
+  .form_bg {
+    padding: 1rem 0.5rem 1.5rem;
+  }
+}

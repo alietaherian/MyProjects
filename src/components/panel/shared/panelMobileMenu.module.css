@@ -1,0 +1,330 @@
+.burger {
+  display: none;
+}
+
+.root {
+  display: none;
+}
+
+@media (max-width: 992px) {
+  .burger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border: 0;
+    border-radius: 12px;
+    background: rgba(113, 29, 28, 0.16);
+    color: #fff8f1;
+    font-size: 1.45rem;
+    cursor: pointer;
+    flex-shrink: 0;
+    outline: none;
+  }
+
+  .burger:focus-visible {
+    box-shadow: 0 0 0 4px rgba(113, 29, 28, 0.1);
+  }
+
+  .root {
+    display: block;
+    pointer-events: none;
+  }
+
+  .root.open {
+    pointer-events: auto;
+  }
+
+  .scrim {
+    position: fixed;
+    inset: 0;
+    z-index: 12040;
+    border: 0;
+    padding: 0;
+    background: rgba(26, 14, 9, 0.46);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    opacity: 0;
+    transition: opacity 0.28s ease;
+  }
+
+  .open .scrim {
+    opacity: 1;
+  }
+
+  .sheet {
+    position: fixed;
+    top: 8px;
+    bottom: 8px;
+    right: 8px;
+    z-index: 12050;
+    width: min(400px, calc(100vw - 16px));
+    height: calc(100dvh - 16px);
+    max-height: calc(100vh - 16px);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding-bottom: env(safe-area-inset-bottom);
+    border-radius: 24px;
+    background:
+      radial-gradient(ellipse 80% 50% at 100% 0%, rgba(113, 29, 28, 0.22), transparent 55%),
+      radial-gradient(ellipse 70% 45% at 0% 100%, rgba(17, 70, 57, 0.16), transparent 50%),
+      linear-gradient(180deg, #fffdf8 0%, #f6eee3 100%);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    box-shadow:
+      0 24px 60px rgba(26, 14, 9, 0.28),
+      inset 0 1px 0 rgba(255, 255, 255, 0.85);
+    transform: translateX(110%);
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .open .sheet {
+    transform: translateX(0);
+  }
+
+  .handle {
+    width: 42px;
+    height: 4px;
+    border-radius: 99px;
+    background: rgba(113, 29, 28, 0.22);
+    margin: 10px auto 0;
+    flex-shrink: 0;
+  }
+
+  .head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 16px 12px;
+    flex-shrink: 0;
+  }
+
+  .user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+  }
+
+  .user img {
+    width: 52px;
+    height: 52px;
+    border-radius: 16px;
+    object-fit: cover;
+    border: 2px solid rgba(113, 29, 28, 0.2);
+    background: #fff;
+  }
+
+  .user p {
+    margin: 0;
+    font-family: shabnam-Bold, shabnam, sans-serif;
+    color: #1a0e09;
+    font-size: 16px;
+  }
+
+  .user span {
+    display: inline-block;
+    margin-top: 4px;
+    font-size: 12px;
+    color: #711d1c;
+    background: rgba(113, 29, 28, 0.1);
+    border-radius: 999px;
+    padding: 3px 8px;
+  }
+
+  .close {
+    width: 38px;
+    height: 38px;
+    border: 0;
+    border-radius: 12px;
+    background: rgba(113, 29, 28, 0.1);
+    color: #711d1c;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .shop {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 0 16px 10px;
+    min-height: 44px;
+    border-radius: 14px;
+    background: #1a0e09;
+    color: #fff8f1;
+    text-decoration: none;
+    font-family: shabnam-Bold, shabnam, sans-serif;
+    font-size: 13.5px;
+    flex-shrink: 0;
+  }
+
+  .shop svg {
+    font-size: 1.15rem;
+  }
+
+  .filter {
+    position: relative;
+    margin: 0 16px 8px;
+    flex-shrink: 0;
+  }
+
+  .filter svg {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(113, 29, 28, 0.7);
+    font-size: 1.1rem;
+    pointer-events: none;
+  }
+
+  .filter input {
+    width: 100%;
+    min-height: 44px;
+    border: 1px solid rgba(113, 29, 28, 0.14);
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.9);
+    color: #1a0e09;
+    padding: 0 40px 0 12px;
+    font-family: shabnam, sans-serif;
+    font-size: 13.5px;
+    outline: none;
+  }
+
+  .label {
+    margin: 8px 18px 8px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #8a6a4f;
+  }
+
+  .scroll {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 8px;
+    scrollbar-width: thin;
+    scrollbar-color: #711d1c #fff3ea;
+  }
+
+  .scroll::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  .scroll::-webkit-scrollbar-track {
+    background: #fff3ea;
+    border-radius: 8px;
+  }
+
+  .scroll::-webkit-scrollbar-thumb {
+    background: #711d1c;
+    border-radius: 8px;
+  }
+
+  .list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 0 16px 8px;
+  }
+
+  .link {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    min-height: 58px;
+    padding: 10px 12px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.78);
+    border: 1px solid rgba(26, 14, 9, 0.07);
+    color: #1a0e09;
+    text-decoration: none;
+  }
+
+  .copy {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+  }
+
+  .copy b {
+    font-size: 14px;
+    font-family: shabnam-Bold, shabnam, sans-serif;
+    font-weight: 700;
+  }
+
+  .copy small {
+    font-size: 11.5px;
+    color: rgba(26, 14, 9, 0.55);
+    line-height: 1.5;
+  }
+
+  .icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(113, 29, 28, 0.1);
+    color: #711d1c;
+    font-size: 1.15rem;
+    flex-shrink: 0;
+  }
+
+  .link_active {
+    background: rgba(113, 29, 28, 0.12);
+    border-color: rgba(113, 29, 28, 0.28);
+    color: #711d1c;
+  }
+
+  .link_active .icon,
+  .link_accent .icon {
+    background: #711d1c;
+    color: #fff8f1;
+  }
+
+  .link_accent {
+    border-color: rgba(113, 29, 28, 0.24);
+    color: #711d1c;
+  }
+
+  .empty {
+    margin: 0;
+    padding: 18px 8px;
+    text-align: center;
+    color: rgba(26, 14, 9, 0.5);
+    font-size: 13px;
+  }
+
+  .logout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 8px 16px 16px;
+    min-height: 48px;
+    border: 0;
+    border-radius: 14px;
+    background: #711d1c;
+    color: #fff8f1;
+    font-family: shabnam-Bold, shabnam, sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .logout svg {
+    font-size: 1.2rem;
+  }
+}

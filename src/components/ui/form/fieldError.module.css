@@ -1,0 +1,12 @@
+.msg {
+  margin: 6px 0 0;
+  color: #9b1c1c;
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: right;
+}
+
+.invalid {
+  border-color: #c2410c !important;
+  background: #fff8f4 !important;
+}

@@ -1,0 +1,379 @@
+.readable {
+  position: relative;
+  overflow-x: hidden;
+  padding-top: 3.5rem;
+  background:
+    radial-gradient(circle 420px at 8% 0%, rgba(113, 29, 28, 0.1), transparent 70%),
+    radial-gradient(circle 380px at 95% 10%, rgba(17, 70, 57, 0.1), transparent 70%),
+    #f7f5f2;
+}
+
+.container {
+  max-width: 1222px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 0 24px;
+  position: relative;
+  z-index: 1;
+}
+
+.main {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row-reverse;
+  margin-top: 0;
+  text-align: right;
+  margin-bottom: 3rem;
+  gap: 32px;
+}
+
+.main section {
+  font-family: shabnam;
+  color: black;
+  width: 50%;
+}
+
+.main>img {
+  width: 50%;
+  max-width: 660px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 20px 45px -18px rgba(17, 70, 57, 0.35);
+}
+
+.main section:nth-child(1) img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 20px 45px -18px rgba(0, 0, 0, 0.25);
+  transition: transform 0.4s ease;
+}
+
+.main section:nth-child(1) img:hover {
+  transform: scale(1.02);
+}
+
+.main span {
+  position: relative;
+  display: inline-block;
+  color: #114639;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.main span::before {
+  content: "";
+  position: absolute;
+  right: -18px;
+  top: 6px;
+  bottom: 6px;
+  width: 4px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #711d1c, #c9a15a);
+}
+
+.main section:nth-child(1) {
+  padding: 40px 20px 20px;
+  text-align: center;
+}
+
+.main section:nth-child(1) p {
+  color: gray;
+  margin: 15px 0 80px;
+  font-size: 15px;
+}
+
+.club {
+  background-image: url("/images/clubset1.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  width: 60% !important;
+  min-height: 280px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 20px 45px -18px rgba(0, 0, 0, 0.35);
+  transition: transform 0.4s ease;
+}
+
+.club:hover {
+  transform: translateY(-4px);
+}
+
+.club::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 35%, rgba(0, 0, 0, 0.75) 100%);
+}
+
+.club div {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  padding: 22px 24px;
+  width: auto;
+  max-width: 411px;
+  background: rgba(255, 255, 255, 0.96);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  border-radius: 12px;
+}
+
+.club p {
+  margin-top: 8px;
+  color: #555;
+  font-size: 14px;
+}
+
+.logo {
+  width: 76px;
+  height: 76px;
+  margin-left: auto;
+  padding: 14px;
+  box-sizing: border-box;
+  border-radius: 50%;
+  background: #fdf6ec;
+  box-shadow: 0 8px 20px -8px rgba(113, 29, 28, 0.35);
+}
+
+.title {
+  color: #711d1c;
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.why_coffee {
+  padding: 80px 30px;
+}
+
+.why_coffee div {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: right;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.red_btn {
+  background-color: #711d1c !important;
+  border: 1px solid #711d1c !important;
+  color: white !important;
+  border-radius: 8px;
+  box-shadow: 0 10px 24px -10px rgba(113, 29, 28, 0.6);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.red_btn:hover {
+  /* transform: translateY(-2px); */
+  box-shadow: 0 14px 28px -10px rgba(113, 29, 28, 0.7);
+}
+
+.why_coffee div button {
+  padding: 0.8rem 1.4rem;
+  cursor: pointer;
+  border: 1px solid #d8cfc2;
+  border-radius: 8px;
+  margin-top: 2rem;
+  color: black;
+  background: white;
+  font-family: shabnam;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.why_coffee div button:not(.red_btn):hover {
+  background: #f5efe6;
+  /* transform: translateY(-2px); */
+}
+
+.why_coffee p:nth-child(3) {
+  margin-top: 1rem;
+  direction: rtl;
+  line-height: 1.8rem;
+  color: gray;
+  font-size: 15px;
+}
+
+@media (max-width: 1200px) {
+  .container {
+    padding: 0 24px;
+  }
+
+  .main span {
+    font-size: 28px;
+  }
+
+  .title {
+    font-size: 38px;
+  }
+
+  .why_coffee {
+    padding: 60px 24px;
+  }
+}
+
+@media (max-width: 992px) {
+  .container {
+    padding: 0 20px;
+  }
+
+  .main {
+    margin-top: 3.5rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+  }
+
+  .main section,
+  .main>img {
+    width: 100%;
+  }
+
+  .club {
+    width: 100% !important;
+    min-height: 320px;
+  }
+
+  .club div {
+    max-width: none;
+    margin: 0 16px;
+    bottom: 16px;
+    left: 0;
+    right: 0;
+  }
+
+  .main section:nth-child(1) p {
+    margin: 15px 0 40px;
+  }
+
+  .title {
+    font-size: 32px;
+  }
+
+  .why_coffee {
+    padding: 40px 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .main {
+    margin-top: 2.5rem;
+    gap: 20px;
+  }
+
+  .main span {
+    font-size: 24px;
+  }
+
+  .main section:nth-child(1) {
+    padding: 24px 12px 12px;
+  }
+
+  .main section:nth-child(1) p {
+    margin: 12px 0 28px;
+    font-size: 14px;
+  }
+
+  .club {
+    min-height: 260px;
+  }
+
+  .club div {
+    padding: 18px 20px;
+    margin: 0 12px;
+    bottom: 12px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .why_coffee {
+    padding: 32px 16px;
+  }
+
+  .why_coffee p:nth-child(3) {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .why_coffee div button {
+    margin-top: 1.2rem;
+    padding: 0.7rem 1rem;
+    font-size: 14px;
+  }
+
+  .logo {
+    width: 64px;
+    height: 64px;
+  }
+}
+
+@media (max-width: 576px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .main {
+    margin-top: 2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .main span {
+    font-size: 20px;
+  }
+
+  .main span::before {
+    right: -12px;
+    width: 3px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+
+  .club {
+    min-height: 220px;
+  }
+
+  .club div {
+    padding: 14px 16px;
+    margin: 0 8px;
+    bottom: 8px;
+  }
+
+  .why_coffee {
+    padding: 24px 12px;
+  }
+
+  .why_coffee div {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .why_coffee div button {
+    width: 100%;
+    margin-top: 0.8rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .container {
+    padding: 0 12px;
+  }
+
+  .main span {
+    font-size: 18px;
+  }
+
+  .title {
+    font-size: 22px;
+  }
+}

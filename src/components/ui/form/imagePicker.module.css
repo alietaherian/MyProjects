@@ -1,0 +1,138 @@
+.picker {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 4.5px;
+  padding: 8px;
+  background: #fff;
+  border: 3px solid #711d1c;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.preview {
+  width: 86px;
+  height: 86px;
+  flex-shrink: 0;
+  border-radius: 4px;
+  background: #fbf6f4;
+  border: 1px solid #ead8d6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: #8a6f6a;
+  text-align: center;
+}
+
+.preview span {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  line-height: 1.4;
+  padding: 0 6px;
+}
+
+.preview span svg {
+  font-size: 22px;
+  color: #711d1c;
+}
+
+.has_image {
+  background: #fff;
+}
+
+.preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.meta {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.choose {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 7px 14px;
+  background: #711d1c;
+  color: #fff !important;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px !important;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.choose:hover {
+  background: #5a1716;
+}
+
+.remove {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin: 0;
+  border: 1px solid #ead8d6;
+  background: #fff;
+  color: #711d1c;
+  border-radius: 5px;
+  padding: 7px 12px;
+  cursor: pointer;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.remove:hover {
+  background: #fbf6f4;
+}
+
+.hidden {
+  display: none;
+}
+
+.name {
+  margin: 0;
+  font-size: 13px;
+  color: #3f2a28;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+.hint {
+  margin: 0;
+  font-size: 11px;
+  color: #8a6f6a;
+}
+
+@media (max-width: 576px) {
+  .picker {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .preview {
+    width: 100%;
+    height: 140px;
+  }
+}

@@ -1,0 +1,108 @@
+.wrap {
+  width: 100%;
+  padding: 14px 12px 10px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #fbf8f4 0%, #f7f2ec 100%);
+}
+
+.caption {
+  margin: 0 0 12px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: #8a6a4f;
+  letter-spacing: 0.04em;
+}
+
+.list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+  position: relative;
+}
+
+.step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 7px;
+  left: calc(-50% + 12px);
+  right: calc(50% + 12px);
+  height: 2px;
+  background: #eadfd6;
+  z-index: 0;
+}
+
+.step.done:not(:last-child)::after,
+.step.active:not(:last-child)::after {
+  background: #114639;
+}
+
+.dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  position: relative;
+  z-index: 1;
+  background: #efe6dc;
+  box-shadow: inset 0 0 0 3px #fff;
+}
+
+.step.done .dot,
+.step.active .dot {
+  background: #114639;
+  box-shadow: 0 0 0 4px rgba(17, 70, 57, 0.12);
+}
+
+.step.active .dot {
+  transform: scale(1.15);
+}
+
+.step em {
+  font-style: normal;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #8a7a70;
+}
+
+.step.active em,
+.step.done em {
+  color: #1a0e09;
+  font-weight: 700;
+}
+
+.compact .step em {
+  font-size: 11px;
+}
+
+@media (max-width: 768px) {
+  .list {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .step {
+    flex-direction: row;
+    justify-content: flex-start;
+    text-align: right;
+    gap: 10px;
+  }
+
+  .step:not(:last-child)::after {
+    display: none;
+  }
+
+  .caption {
+    text-align: right;
+  }
+}

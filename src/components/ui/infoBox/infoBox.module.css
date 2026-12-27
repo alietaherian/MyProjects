@@ -1,0 +1,74 @@
+.box {
+  border-radius: 14px;
+  padding: 14px 16px 16px;
+  border: 1px solid rgba(113, 29, 28, 0.14);
+  border-right: 3px solid #711d1c;
+  position: relative;
+  width: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  color: inherit;
+  text-decoration: none;
+  background: #fff8f1;
+  box-sizing: border-box;
+  overflow: hidden;
+  min-width: 0;
+  transition: background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.box:hover {
+  background: #fff;
+  border-color: rgba(113, 29, 28, 0.28);
+  box-shadow: 0 8px 20px rgba(113, 29, 28, 0.08);
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.box p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: rgba(26, 14, 9, 0.62);
+  word-break: break-word;
+}
+
+.icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: rgba(113, 29, 28, 0.1);
+  color: #711d1c;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 1.15rem;
+}
+
+.value {
+  font-family: shabnam-Bold, shabnam, sans-serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #1a0e09;
+  letter-spacing: 0;
+  line-height: 1.2;
+}
+
+@media (max-width: 576px) {
+  .value {
+    font-size: 1.3rem;
+  }
+
+  .icon {
+    width: 32px;
+    height: 32px;
+    font-size: 1rem;
+  }
+}

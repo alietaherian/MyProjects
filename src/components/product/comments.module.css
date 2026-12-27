@@ -1,0 +1,56 @@
+.comments {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
+  gap: 40px;
+  align-items: start;
+}
+
+.comments span {
+  margin-right: 0.3rem;
+}
+
+.user_comments {
+  min-width: 0;
+}
+
+.form_bg {
+  min-width: 0;
+  background: #faf6f1;
+  border: 1px solid rgba(26, 14, 9, 0.06);
+  border-radius: 16px;
+  padding: 22px;
+  box-sizing: border-box;
+  position: sticky;
+  top: 96px;
+}
+
+.title {
+  font-size: 16px;
+  color: #1a0e09;
+  font-family: shabnam-Bold, shabnam, sans-serif;
+  margin-bottom: 16px;
+  line-height: 1.7;
+}
+
+.no_comment {
+  color: rgba(26, 14, 9, 0.45);
+  font-size: 13.5px;
+  margin-top: 12px;
+}
+
+@media (max-width: 992px) {
+  .comments {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .form_bg {
+    position: static;
+  }
+}
+
+@media (max-width: 576px) {
+  .comments {
+    gap: 24px;
+  }
+}

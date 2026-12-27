@@ -1,0 +1,460 @@
+.card {
+    width: 100%;
+    direction: rtl;
+    position: relative;
+    color: black;
+}
+
+.details_container {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #ffffff;
+}
+
+.details_container img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    display: block;
+    background: #ffffff;
+    transition: transform 0.45s ease;
+}
+
+.details_container:hover img {
+    transform: scale(1.07);
+}
+
+.details_container::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top,
+            rgba(0, 0, 0, 0.72) 0%,
+            rgba(0, 0, 0, 0.32) 55%,
+            rgba(0, 0, 0, 0.06) 100%);
+    opacity: 0;
+    transition: opacity 0.32s ease;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.details_container:hover::before {
+    opacity: 1;
+}
+
+/* ── سه دکمه روی تصویر ── */
+.overlay_actions {
+    position: absolute;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    z-index: 3;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.28s ease, visibility 0.28s;
+    width: max-content;
+    min-width: 165px;
+}
+
+.details_container:hover .overlay_actions {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.overlay_btn {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    /* آیکون سمت راست */
+    gap: 8px;
+    padding: 7px 16px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.52);
+    border-radius: 9px;
+    color: #fff;
+    font-size: 0.84rem;
+    font-family: shabnam;
+    cursor: pointer;
+    pointer-events: auto;
+    position: relative;
+    z-index: 1;
+    text-decoration: none;
+    transition: background 0.18s, border-color 0.18s, backdrop-filter 0.3s ease;
+    white-space: nowrap;
+    font-weight: 500;
+    letter-spacing: 0.1px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+}
+
+/* برای دکمه‌هایی که متن طولانی دارند، آیکون در سمت راست و متن در کنار آن */
+.overlay_btn svg {
+    font-size: 1.05rem;
+    flex-shrink: 0;
+    order: -1;
+}
+
+.overlay_btn:hover:not(:disabled) {
+    background: rgba(255, 255, 255, 0.28);
+    border-color: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+}
+
+.overlay_btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+/* ── counter (in-cart state) ── */
+.counter_btn_wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0;
+    padding: 4px 6px !important;
+}
+
+.counter_minus,
+.counter_plus {
+    width: 26px;
+    height: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.18);
+    transition: background 0.15s, transform 0.1s;
+    flex-shrink: 0;
+    user-select: none;
+}
+
+.counter_minus:hover,
+.counter_plus:hover {
+    background: rgba(255, 255, 255, 0.35);
+    transform: scale(1.1);
+}
+
+.counter_num {
+    flex: 1;
+    text-align: center;
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: #fff;
+    min-width: 28px;
+    user-select: none;
+}
+
+/* ── Card info ── */
+.details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    text-align: center;
+    padding: 12px 4px 6px;
+}
+
+.details a {
+    color: #1a0e09;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    font-family: shabnam;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    display: block;
+    transition: color 0.15s;
+}
+
+.details a:hover {
+    color: #711d1c;
+}
+
+.card span {
+    color: rgb(52, 24, 14);
+    font-size: 13px;
+    font-family: shabnam;
+}
+
+.card .counter_minus,
+.card .counter_plus,
+.card .counter_num {
+    color: #fff;
+}
+
+.card .price,
+.card .sale_price {
+    color: #1a0e09;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.price_lg {
+    font-size: 17px !important;
+    font-weight: 700;
+    letter-spacing: -0.2px;
+}
+
+.card .categoryLabel {
+    display: inline-flex;
+    align-items: center;
+    font-size: 11px;
+    color: #711d1c;
+    background: rgba(113, 29, 28, 0.08);
+    border: 1px solid rgba(113, 29, 28, 0.12);
+    border-radius: 999px;
+    padding: 3px 10px;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.card .badge_new {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 4;
+    display: inline-flex;
+    align-items: center;
+    height: 26px;
+    padding: 0 10px;
+    background: #eef6f2;
+    color: #114639;
+    font-size: 12px;
+    font-weight: 700;
+    font-family: shabnam-Bold, shabnam, sans-serif;
+    border-radius: 8px;
+    border: 1px solid #cfe0d8;
+}
+
+.action_stack {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    pointer-events: auto;
+}
+
+.action_chip {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    min-height: 32px;
+    flex-shrink: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    color: rgba(110, 110, 118, 0.78);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1;
+    font-size: 0;
+    transition: color 0.18s ease, opacity 0.18s ease;
+}
+
+.action_chip svg {
+    font-size: 1.28rem;
+    filter: drop-shadow(0 1px 1px rgba(255, 255, 255, 0.7));
+}
+
+.action_chip:hover:not(:disabled),
+.action_chip:disabled {
+    background: transparent;
+}
+
+.action_chip:hover:not(:disabled) {
+    color: rgba(90, 90, 98, 0.92);
+}
+
+.action_chip:disabled {
+    opacity: 0.55;
+    cursor: default;
+}
+
+.action_chip[aria-pressed="true"] {
+    color: #5a5a62;
+    background: transparent;
+}
+
+.price_wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+
+.price_now {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.card .sale_price {
+    color: #1a0e09;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.card .off_badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 36px;
+    height: 22px;
+    padding: 0 6px;
+    border-radius: 6px;
+    background: #f4eee8;
+    color: #5c2a1f;
+    font-size: 11.5px;
+    font-weight: 700;
+    font-family: shabnam-Bold, shabnam, sans-serif;
+    border: 1px solid #e4d5c8;
+}
+
+.card .old_price {
+    color: rgba(26, 14, 9, 0.45);
+    font-size: 12px;
+    text-decoration: line-through;
+}
+
+.rail_card {
+    background: #fff;
+    border-radius: 10px;
+    border: 1px solid #ececec;
+    overflow: hidden;
+    height: 100%;
+}
+
+.rail_card .details_container,
+.rail_card .details_container:hover {
+    overflow: hidden;
+}
+
+.rail_card .details_container::before {
+    content: none;
+}
+
+.rail_card .details_container:hover img {
+    transform: none;
+}
+
+.rail_card .details_container img {
+    height: 168px;
+}
+
+.rail_card .details {
+    padding: 8px 6px 10px;
+}
+
+.rail_card .details a {
+    font-size: 13px;
+}
+
+.action_stack_rail {
+    top: 8px;
+    left: 8px;
+    gap: 4px;
+}
+
+.action_stack_rail .action_chip {
+    width: 26px;
+    height: 26px;
+    min-width: 26px;
+    min-height: 26px;
+}
+
+.action_stack_rail .action_chip svg {
+    font-size: 1.05rem;
+}
+
+@media (max-width: 992px) {
+    .details_container img {
+        height: 260px;
+    }
+
+    .rail_card .details_container img {
+        height: 150px;
+    }
+}
+
+@media (max-width: 768px) {
+    .details_container img {
+        height: 240px;
+    }
+
+    .rail_card .details_container img {
+        height: 140px;
+    }
+
+    .details_container::before {
+        display: none;
+    }
+
+    .overlay_actions {
+        position: relative;
+        z-index: 4;
+        transform: none !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        pointer-events: auto;
+        width: 100%;
+        min-width: 0;
+        margin-top: 8px;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        bottom: auto;
+        left: auto;
+        gap: 6px;
+    }
+
+    .overlay_btn {
+        font-size: 0.75rem;
+        padding: 6px 10px;
+        background: rgba(113, 29, 28, 0.08);
+        color: #711d1c;
+        border-color: rgba(113, 29, 28, 0.16);
+        box-shadow: none;
+        flex: 1 1 30%;
+        justify-content: center;
+        min-width: 0;
+    }
+
+    .overlay_btn svg,
+    .counter_minus,
+    .counter_plus,
+    .counter_num {
+        color: #711d1c !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .details_container img {
+        height: 220px;
+    }
+
+    .overlay_actions {
+        min-width: 0;
+    }
+}

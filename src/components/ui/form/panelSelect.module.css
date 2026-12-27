@@ -1,0 +1,136 @@
+.wrap {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+
+.compact .trigger {
+  min-height: 40px;
+  padding: 8px 12px 8px 40px;
+  font-size: 14.5px;
+  border-radius: 10px;
+}
+
+.trigger {
+  position: relative;
+  width: 100%;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  padding: 10px 14px 10px 44px;
+  border: 1.5px solid #711d1c;
+  border-radius: 10px;
+  background: #fff;
+  color: #1a0e09;
+  font-family: shabnam, sans-serif;
+  font-size: 16px;
+  text-align: right;
+  cursor: pointer;
+  outline: none;
+}
+
+.trigger:focus-visible,
+.open {
+  border-color: #711d1c;
+  box-shadow: 0 0 0 4px rgba(113, 29, 28, 0.1);
+}
+
+.trigger svg {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  color: #711d1c;
+  pointer-events: none;
+  flex-shrink: 0;
+}
+
+.open svg {
+  transform: translateY(-50%) rotate(180deg);
+}
+
+.value,
+.placeholder {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  width: 100%;
+}
+
+.placeholder {
+  color: rgba(26, 14, 9, 0.42);
+}
+
+.menu {
+  position: fixed;
+  z-index: 14000;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  overflow-x: hidden;
+  overflow-y: auto;
+  background: #fffdf8;
+  border: 1px solid rgba(113, 29, 28, 0.16);
+  border-radius: 12px;
+  box-shadow: 0 16px 36px rgba(26, 14, 9, 0.18);
+  box-sizing: border-box;
+}
+
+.menu li {
+  list-style: none;
+}
+
+.option,
+.option_active {
+  width: 100%;
+  display: block;
+  text-align: right;
+  border: 0;
+  background: transparent;
+  color: #1a0e09;
+  padding: 10px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: shabnam, sans-serif;
+  font-size: 14.5px;
+  line-height: 1.6;
+  white-space: normal;
+  word-break: break-word;
+  outline: none;
+}
+
+.option:hover,
+.option:focus-visible,
+.option_active {
+  background: rgba(113, 29, 28, 0.08);
+  color: #711d1c;
+  outline: none;
+}
+
+@media (max-width: 992px) {
+  .option,
+  .option_active {
+    padding: 12px;
+    font-size: 16px;
+  }
+}
+
+.overlay {
+  display: block;
+  position: fixed;
+  inset: 0;
+  z-index: 13990;
+  border: 0;
+  padding: 0;
+  background: rgba(26, 14, 9, 0.18);
+}
+
+.menu_sheet {
+  z-index: 14000;
+}

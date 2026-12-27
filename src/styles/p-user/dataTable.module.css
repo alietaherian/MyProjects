@@ -1,0 +1,201 @@
+.page {
+  min-width: 0;
+}
+
+.title {
+  margin: 24px 0 8px;
+  text-align: right;
+  position: relative;
+  font-size: 26px;
+  z-index: 1;
+  font-weight: 500;
+}
+
+.title span {
+  background: #fff;
+  padding: 0 12px 0 0;
+}
+
+.title:after {
+  border-bottom: 1px solid #711d1c;
+  box-shadow: 0 1px 0 0 #711d1c;
+  content: "";
+  position: absolute;
+  top: 51%;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: -1;
+}
+
+.table {
+  width: 100%;
+  background-color: #fff8f1;
+  border-collapse: collapse;
+}
+
+.table tbody tr {
+  background-color: #fff;
+}
+
+.table th {
+  border: none;
+  color: #000000;
+  text-align: center;
+}
+
+.table tr {
+  vertical-align: middle;
+}
+
+.table td,
+.table th {
+  padding: 10px 16px;
+  text-align: center;
+}
+
+.btn {
+  font-size: 13px;
+  background: #1a0e09;
+  padding: 0.45rem 0.8rem;
+  cursor: pointer;
+  border: 0;
+  border-radius: 8px;
+  color: white;
+}
+
+.table_container {
+  padding: 24px 25px 40px;
+}
+
+.cards {
+  display: none;
+}
+
+.stars {
+  display: inline-flex;
+  gap: 2px;
+  color: #711d1c;
+}
+
+.no_check {
+  font-size: 13px;
+  background: #711d1c;
+  padding: 0.4rem 0.7rem;
+  cursor: pointer;
+  border: 0;
+  border-radius: 8px;
+  color: white;
+}
+
+.empty {
+  color: #711d1c;
+  background-color: rgba(113, 29, 28, 0.08);
+  padding: 1.2rem 1.5rem;
+  width: max-content;
+  max-width: calc(100% - 32px);
+  margin: 3rem auto;
+  font-size: 1.05rem;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.empty p {
+  margin: 0;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid rgba(113, 29, 28, 0.12);
+  border-radius: 14px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card_top {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.card_top b {
+  font-family: shabnam-Bold, shabnam, sans-serif;
+  word-break: break-word;
+}
+
+.card_top span {
+  font-size: 12px;
+  color: rgba(26, 14, 9, 0.5);
+  flex-shrink: 0;
+}
+
+.card_actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.card_actions em {
+  font-style: normal;
+  font-size: 12.5px;
+  border-radius: 999px;
+  padding: 5px 10px;
+}
+
+.status_ok {
+  background: rgba(17, 70, 57, 0.12);
+  color: #114639;
+}
+
+.status_wait {
+  background: rgba(113, 29, 28, 0.1);
+  color: #711d1c;
+}
+
+.card_actions button {
+  border: 0;
+  background: #1a0e09;
+  color: #fff;
+  border-radius: 10px;
+  min-height: 36px;
+  padding: 0 12px;
+  cursor: pointer;
+  font-family: shabnam-Bold, shabnam, sans-serif;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 20px;
+    margin: 16px 16px 8px;
+  }
+
+  .title span {
+    padding: 0;
+    background: transparent;
+  }
+
+  .title:after {
+    display: none;
+  }
+
+  .table_container {
+    display: none;
+  }
+
+  .cards {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 8px 16px 28px;
+  }
+
+  .empty {
+    margin: 2rem 16px;
+    font-size: 14px;
+    width: auto;
+  }
+}

@@ -1,0 +1,141 @@
+.title {
+  margin: 24px 0 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  position: relative;
+  font-size: 26px;
+  z-index: 1;
+  font-weight: 500;
+}
+
+.title a {
+  background-color: #ffffff;
+  color: #711d1c;
+  font-size: 14px;
+  display: inline-flex;
+  border-radius: 999px;
+  padding: 8px 14px;
+  align-items: center;
+  border: 1px solid #711d1c;
+  text-decoration: none;
+  font-family: shabnam-Bold, shabnam, sans-serif;
+  white-space: nowrap;
+}
+
+.title span {
+  background: #fff;
+  padding: 0 12px 0 0;
+}
+
+.title:after {
+  border-bottom: 1px solid #711d1c;
+  box-shadow: 0 1px 0 0 #711d1c;
+  content: "";
+  position: absolute;
+  top: 51%;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: -1;
+}
+
+.container {
+  padding: 0 30px 32px;
+  min-width: 0;
+}
+
+.content {
+  display: grid;
+  padding: 0;
+  gap: 16px;
+  margin-bottom: 1.5rem;
+  grid-template-columns: 1fr 1fr;
+  align-items: flex-end;
+}
+
+.group {
+  display: flex;
+  gap: 6px;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.group label {
+  font-size: 13.5px;
+  color: #1a0e09;
+}
+
+.apply {
+  width: max-content;
+  min-height: 48px;
+  padding: 0 1.3rem;
+  border: 0;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  background-color: #711d1c;
+  font-family: shabnam-Bold, shabnam, sans-serif;
+  outline: none;
+}
+
+.apply:focus-visible {
+  box-shadow: 0 0 0 4px rgba(113, 29, 28, 0.1);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  min-width: 0;
+}
+
+.empty {
+  width: 100%;
+  border-radius: 12px;
+  background-color: rgba(113, 29, 28, 0.08);
+  text-align: center;
+  margin-top: 24px;
+  padding: 28px 16px;
+  color: #711d1c;
+}
+
+.empty p {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px 28px;
+  }
+
+  .title {
+    font-size: 20px;
+    margin: 16px 0 18px;
+  }
+
+  .title span {
+    padding: 0;
+    background: transparent;
+  }
+
+  .title:after {
+    display: none;
+  }
+
+  .title a {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .content {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .apply {
+    width: 100%;
+  }
+}

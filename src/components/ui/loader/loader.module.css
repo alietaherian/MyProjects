@@ -1,0 +1,28 @@
+.wrap {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4eee8;
+}
+
+.compact {
+  min-height: 220px;
+  background: transparent;
+}
+
+.spinner {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid rgba(26, 14, 9, 0.12);
+  border-top-color: #1a0e09;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

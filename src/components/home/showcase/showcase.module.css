@@ -1,0 +1,407 @@
+.wrap {
+  max-width: 1222px;
+  margin: 28px auto 0;
+  width: 100%;
+  padding: 0 24px;
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 320px;
+}
+
+.brand_wrap {
+  margin-bottom: 8px;
+}
+
+.banner {
+  direction: rtl;
+  display: grid;
+  grid-template-columns: 176px minmax(0, 1fr);
+  align-items: stretch;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.theme_amazing {
+  background: #3ea34c;
+}
+
+.theme_sales {
+  background: #711d1c;
+}
+
+.theme_popular {
+  background: #114639;
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 16px 10px;
+  color: #fff;
+  gap: 12px;
+}
+
+.theme_amazing .intro {
+  justify-content: flex-start;
+  padding-top: 28px;
+  padding-bottom: 22px;
+}
+
+.intro_icon {
+  width: 56px;
+  height: 56px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  font-size: 1.7rem;
+}
+
+.theme_amazing .intro_icon {
+  font-size: 1.8rem;
+  font-weight: 800;
+  font-family: shabnam-Bold, shabnam, sans-serif;
+}
+
+.intro h2 {
+  margin: 0;
+  font-size: 1.4rem;
+  font-family: shabnam-Bold, shabnam, sans-serif;
+  line-height: 1.4;
+}
+
+.intro p {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.timer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 2px;
+}
+
+.timer span {
+  min-width: 38px;
+  height: 34px;
+  padding: 0 6px;
+  border-radius: 8px;
+  background: #fff;
+  color: #1a0e09;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 800;
+  font-family: shabnam-Bold, shabnam, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.timer em {
+  color: #fff;
+  font-style: normal;
+  font-weight: 800;
+}
+
+.view_all {
+  margin-top: 6px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #1a0e09;
+  background: #fff;
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.theme_amazing .view_all {
+  margin-top: auto;
+}
+
+.view_all:hover {
+  background: #f6f3ee;
+}
+
+.slider,
+.stage,
+.brand_slider {
+  min-width: 0;
+  position: relative;
+}
+
+.stage {
+  background: #fff;
+  border-radius: 12px;
+  height: 300px;
+  overflow: hidden;
+}
+
+.track,
+.brand_track {
+  display: flex;
+  align-items: stretch;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+  cursor: grab;
+}
+
+.track {
+  height: 100%;
+}
+
+.track::-webkit-scrollbar,
+.brand_track::-webkit-scrollbar {
+  display: none;
+}
+
+.track {
+  gap: 8px;
+  padding: 10px 42px 10px 10px;
+}
+
+.brand_track {
+  gap: 12px;
+  padding: 0 42px 0 4px;
+}
+
+.track:active,
+.brand_track:active {
+  cursor: grabbing;
+}
+
+.slide {
+  flex: 0 0 22.5%;
+  min-width: 168px;
+  height: auto;
+  scroll-snap-align: start;
+}
+
+.navBtn {
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.navBtn::after {
+  content: "";
+  display: block;
+  width: 8px;
+  height: 8px;
+  margin: 0 auto;
+  border-top: 2px solid #424242;
+  border-right: 2px solid #424242;
+}
+
+.navPrev {
+  right: 8px;
+}
+
+.navPrev::after {
+  transform: rotate(45deg);
+  margin-right: 3px;
+}
+
+.navNext {
+  left: 8px;
+}
+
+.navNext::after {
+  transform: rotate(-135deg);
+  margin-left: 3px;
+}
+
+.brand_box {
+  direction: rtl;
+  background: #fff;
+  border: 1px solid #ececec;
+  border-radius: 16px;
+  padding: 18px 18px 20px;
+}
+
+.brand_head {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.brand_spark {
+  width: 18px;
+  height: 18px;
+  background: #114639;
+  clip-path: polygon(50% 0, 61% 35%, 100% 50%, 61% 65%, 50% 100%, 39% 65%, 0 50%, 39% 35%);
+}
+
+.brand_head h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #1a0e09;
+  font-family: shabnam-Bold, shabnam, sans-serif;
+}
+
+.brand_track .slide {
+  flex-basis: 16.6%;
+  min-width: 132px;
+}
+
+.brand_card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-height: 168px;
+  background: #fff;
+  border: 1px solid #ececec;
+  border-radius: 10px;
+  padding: 18px 10px;
+  text-decoration: none;
+  color: #1a0e09;
+}
+
+.brand_icon {
+  width: 72px;
+  height: 72px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #1a0e09;
+}
+
+.brand_card strong {
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.5;
+}
+
+@media (max-width: 1200px) {
+  .slide {
+    flex-basis: 28%;
+  }
+
+  .brand_track .slide {
+    flex-basis: 20%;
+  }
+}
+
+@media (max-width: 992px) {
+  .wrap {
+    padding: 0 20px;
+  }
+
+  .banner {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+
+  .stage {
+    height: 280px;
+  }
+
+  .slide {
+    flex-basis: 34%;
+  }
+
+  .brand_track .slide {
+    flex-basis: 28%;
+  }
+
+  .intro,
+  .theme_amazing .intro {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    text-align: right;
+    padding: 16px 18px;
+    gap: 8px 12px;
+  }
+
+  .intro h2,
+  .intro p {
+    flex: 1 1 auto;
+  }
+
+  .intro_icon {
+    width: 42px;
+    height: 42px;
+    font-size: 1.25rem;
+  }
+
+  .view_all,
+  .theme_amazing .view_all {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .wrap {
+    padding: 0 16px;
+    margin-top: 20px;
+  }
+
+  .intro {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .intro h2 {
+    font-size: 1.2rem;
+    width: 100%;
+  }
+
+  .slider {
+    padding: 10px 10px 12px;
+  }
+
+  .stage {
+    height: 260px;
+  }
+
+  .slide {
+    flex-basis: 68%;
+    min-width: 148px;
+  }
+
+  .track {
+    padding: 10px 12px 10px;
+  }
+
+  .brand_track {
+    padding: 0 12px;
+  }
+
+  .navBtn {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) and (min-width: 577px) {
+  .slide {
+    flex-basis: 44%;
+  }
+}
